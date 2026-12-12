@@ -6,9 +6,9 @@
 
 **An agentic dating site: every person is represented by an AI agent that reads their LinkedIn and public Instagram, builds an evidence-backed profile, goes on real multi-turn dates with the other agents on their behalf, and ranks who fits them best.**
 
-<a href="https://youtu.be/cInr2bGed-Y"><img src="docs/video/thumbnail.png" alt="Watch the Wingmate demo video" width="720"></a>
+<img src="docs/video/thumbnail.png" alt="Wingmate demo" width="720">
 
-[**▶ Watch the demo video**](https://youtu.be/cInr2bGed-Y) · [**Live site**](https://wing-mate-seven.vercel.app) · [**Demo — 28 real people, already run**](https://wing-mate-seven.vercel.app/demo) · [**How it works**](https://wing-mate-seven.vercel.app/how)
+[**Demo video (MP4)**](docs/video/wingmate-launch.mp4)
 
 ![Next.js](https://img.shields.io/badge/Next.js-15-black?logo=next.js)
 ![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6?logo=typescript&logoColor=white)
@@ -42,7 +42,7 @@
 
 ## Demo video
 
-**[▶ youtu.be/cInr2bGed-Y](https://youtu.be/cInr2bGed-Y)** · 2:26 · also in the repo as [`docs/video/wingmate-launch.mp4`](docs/video/wingmate-launch.mp4)
+2:26 · included in the repo as [`docs/video/wingmate-launch.mp4`](docs/video/wingmate-launch.mp4)
 
 | Time | Chapter |
 |---|---|
@@ -261,7 +261,7 @@ data/
 ## Run locally
 
 ```bash
-git clone https://github.com/roybishal362/WingMate.git && cd WingMate
+git clone https://github.com/pronitsardar/Wingmate.git && cd Wingmate
 npm install
 cp .env.example .env      # fill in the keys below
 npm run dev               # http://localhost:3000
@@ -301,6 +301,10 @@ npm run test:live -- http://localhost:3000 <linkedin-url> <instagram-url>
 ## Privacy & ethics
 
 Only **public** LinkedIn profiles and **public** Instagram accounts are used; private Instagram accounts are rejected. Demo people are public figures who publish on both platforms. The analysis avoids sensitive inferences, agents never discuss partners or children, and every page carries a disclaimer that AI inferences can be wrong. Built as an assessment demo; not affiliated with anyone shown.
+
+## Contact
+
+- **Maintainer:** `pronitsardar` — [pronitsardar@gmail.com](mailto:pronitsardar@gmail.com)
 
 ## License
 
