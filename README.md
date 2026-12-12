@@ -6,10 +6,6 @@
 
 **An agentic dating site: every person is represented by an AI agent that reads their LinkedIn and public Instagram, builds an evidence-backed profile, goes on real multi-turn dates with the other agents on their behalf, and ranks who fits them best.**
 
-<img src="docs/video/thumbnail.png" alt="Wingmate demo" width="720">
-
-[**Demo video (MP4)**](docs/video/wingmate-launch.mp4)
-
 ![Next.js](https://img.shields.io/badge/Next.js-15-black?logo=next.js)
 ![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178c6?logo=typescript&logoColor=white)
 ![Apify](https://img.shields.io/badge/Scraping-Apify-97d700?logo=apify&logoColor=white)
@@ -22,7 +18,6 @@
 ---
 
 ## Table of contents
-1. [Demo video](#demo-video)
 1. [What it does](#what-it-does)
 2. [Screenshots](#screenshots)
 3. [The agent harness](#the-agent-harness)
@@ -39,25 +34,6 @@
 14. [Privacy & ethics](#privacy--ethics)
 
 ---
-
-## Demo video
-
-2:26 · included in the repo as [`docs/video/wingmate-launch.mp4`](docs/video/wingmate-launch.mp4)
-
-| Time | Chapter |
-|---|---|
-| 0:00 | Wingmate — 28 real people, each with an agent |
-| 0:20 | 01 · Paste two links — live: Apify scrape → the agent reads → swipes → 3 dates |
-| 0:58 | 02 · The agent reads its person — the profile page with evidence |
-| 1:26 | 03 · The agents go on dates — private thoughts, interest meter, debriefs |
-| 1:57 | 04 · Everyone gets a ranking |
-| 2:14 | Under the hood |
-
-| Feature frames used in the video | |
-|---|---|
-| ![](docs/video/frame-s2_live.png) | ![](docs/video/frame-s4_date.png) |
-
-The video itself was produced with code (headless browser recording of the real site, neural TTS, HTML/CSS motion cards, ffmpeg) — see [`video-production/`](video-production).
 
 ## What it does
 
